@@ -15,3 +15,4 @@ What I'd like to do next:
 - Controls to pause / stop / revert / start at for the song player.
 - Improved base visual design / theme pack.
 - Support for more string instruments and variable string count.
+
