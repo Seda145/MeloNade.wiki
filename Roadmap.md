@@ -5,6 +5,7 @@ What I'd like to do next:
 - Process techniques from the input like bends, slides, hammer ons, mutes, vibrato.
 - Write these techniques per note / tick to the midi file or json. So far I've seen pitch bends written in midi files by tick which bloat the file enormously.
 - Improve pitch detection on the audio processor.
+- Implement chord detection, or at least detect the lowest note on it.
 - Display the original tuning per song and hide the song if the tuning on the current instrument does not reach all notes?
 - Add the option to listen to the input device, processed through basic effects (virtual guitar pedals).
 - Add end user feedback to an html widget for when something goes wrong, so they don't require looking at the console.
@@ -15,4 +16,3 @@ What I'd like to do next:
 - Controls to pause / stop / revert / start at for the song player.
 - Improved base visual design / theme pack.
 - Support for more string instruments and variable string count.
-
