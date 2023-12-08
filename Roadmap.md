@@ -13,7 +13,6 @@ What I'd like to do next:
 - Improve note readability. Currently notes can overlap and while increasing BassGuitarVisualizer.movePixelsPerSecond improves this, it also causes the track movement to appear more choppy.
 - Interpolate widgets such as pitch detection / volume more smoothly for human readability, when 100% accuracy to the actual data from audioProcessor does not have the priority.
 - Controls to pause / stop / revert / start at for the song player.
-- Improved base visual design / theme pack.
 - Support for more string instruments and variable string count.
 - Addition of a short pause before a song intro so it doesn't start immediately.
 - Ability to search / filter / favorite within the song list.
