@@ -10,7 +10,6 @@ What I'd like to do next:
 - Add the option to listen to the input device, processed through basic effects (virtual guitar pedals).
 - Add end user feedback to an html widget for when something goes wrong, so they don't require looking at the console.
 - Automate loading / saving from the userdata folder when browsers support this better.
-- Make a vertical visualizer for notes similar to rocksmith where notes come towards you, because I feel this would be much less exhausting on the eyes.
 - Improve note readability. Currently notes can overlap and while increasing BassGuitarVisualizer.movePixelsPerSecond improves this, it also causes the track movement to appear more choppy.
 - Interpolate widgets such as pitch detection / volume more smoothly for human readability, when 100% accuracy to the actual data from audioProcessor does not have the priority.
 - Controls to pause / stop / revert / start at for the song player.
