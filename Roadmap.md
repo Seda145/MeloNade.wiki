@@ -17,4 +17,3 @@ What I'd like to do next:
 - Addition of a short pause before a song intro so it doesn't start immediately.
 - Ability to search / filter / favorite within the song list.
 - Ability to make a playlist.
-- Implement dynamic lighting in response to the already analyzed audio data.
